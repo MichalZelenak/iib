@@ -702,3 +702,5 @@ To add manual instrumentation to a function:
 @instrument_tracing(span_nam="test_instrumentation")
 def test_instrumentation():
 ```
+
+<!-- CLOUDDST-33087 no-open-dispatch smoke 20261208T202134Z -->
